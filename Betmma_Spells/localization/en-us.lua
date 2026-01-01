@@ -208,12 +208,66 @@ return {
                     "the sequence of a Spell",
                 }
             }
+        },
+        Booster = {
+            p_betm_spells_spell_pack = {
+                name = "Spell Pack",
+                text = {
+                    "Choose {C:attention}#1#{} of",
+                    "up to {C:attention}#2#{} Spells"
+                }
+            }
+        },
+        Other = {
+            card_extra_mult = {
+                text = {
+                    "{C:mult}+#1#{} extra mult"
+                }
+            },
+            card_extra_p_dollars = {
+                text = {
+                    "{C:money}+$#1#{}"
+                }
+            },
+            card_extra_mult_neg = {
+                text = {
+                    "{C:red}#1#{} extra mult"
+                }
+            },
+            card_extra_p_dollars_neg = {
+                text = {
+                    "{C:red}$#1#{}"
+                }
+            },
         }
     },
     misc = {
         dictionary = {
             b_spell_cards = "Spell Cards",
             k_spell = "Spell",
+            b_fuse = "FUSE",
+            b_reroll = "REROLL",
+            spell_not = "not ",
+            spell_Heart = "Heart",
+            spell_Diamond = "Diamond",
+            spell_Club = "Club",
+            spell_Spade = "Spade",
+            spell_Ace = "Ace",
+            spell_Face = "Face",
+            spell_Numbered = "Numbered",
+            k_betmma_spell_pack = "Spell Pack",
+            k_betmma_smoke = "Smoke!",
+            k_betmma_downgrade_ex = "Downgrade!",
+            k_betmma_reflection = "Reflection!",
+            k_betmma_crystal = "Crystalization!",
+            k_spell_collection = "Spells",
+            k_spell_name = "Spell",
+            k_spell_undiscovered_name = "Not Discovered",
+            k_spell_undiscovered_text = {
+                "Fuse this spell in",
+                "an unseeded run to",
+                "learn what it does"
+            },
         }
     }
 }
