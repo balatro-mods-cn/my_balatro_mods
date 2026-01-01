@@ -4,261 +4,254 @@ return {
             c_betm_abilities_GIL={
                 name = "全局解释器锁",
                 text = {
-                    "If all jokers are {C:attention}Eternal{}, remove",
-                    "{C:attention}Eternal{} from all jokers. Otherwise,",
-                    "set all jokers to be {C:attention}Eternal{}.",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "如果所有小丑都是{C:attention}永恒{}的，移除",
+                    "所有小丑的{C:attention}永恒{}属性。否则，",
+                    "使所有小丑变为{C:attention}永恒{}属性。",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_glitched_seed={
-                name = "Glitched Seed",
+                name = "故障种子",
                 text = {
-                    "Next #5# {C:attention}random events",
-                    "are guaranteed success",
-                    "(#4# times left)",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "接下来的 #5# 个{C:attention}随机事件",
+                    "必定成功",
+                    "(剩余次数：#4#)",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_rank_bump={
-                name = "Rank Bump",
+                name = "点数提升",
                 text = {
-                    "Temporarily increase ranks of",
-                    "chosen cards by 1 for this hand",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "暂时提升所选牌的点数 1，",
+                    "持续至本轮手牌结束",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_variable={
-                name = "Variable",
+                name = "变量",
                 text = {
-                    "Select {C:attention}some{} cards, let {C:attention}X{}",
-                    "be the rank of {C:attention}rightmost card{}, then",
-                    "increase ranks of other cards by {C:attention}X{}",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "选择{C:attention}一些{}牌，设 {C:attention}X{}",
+                    "为{C:attention}最右侧手牌{}的点数，然后",
+                    "提升其它牌的点数 {C:attention}X{}",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_cached_hand={
-                name = "Cached Hand",
+                name = "缓存手牌",
                 text = {
-                    "{C:attention}Hand type{} of next hand is",
-                    "set to the last hand",
-                    "that is {C:attention}#4#",
-                    "(#5# hands left)",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "下一次出牌的{C:attention}牌型{}被设为",
+                    "上一次为 {C:attention}#4#{} 的牌型",
+                    "(剩余次数：#5#)",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_heal={
-                name = "Heal",
+                name = "治疗",
                 text = {
-                    "Undebuff selected cards",
-                    "for this hand",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "解除所选牌的减益状态，",
+                    "持续至本轮手牌结束",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_absorber={
-                name = "Absorber",
+                name = "吸收器",
                 text = {
-                    "Reduce {C:blue}Hand{} to 1, and gain",
-                    "{X:mult,C:white}X#4#{} for each hand reduced",
-                    "Current Xmult: {X:mult,C:white}X#5#{}",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "将{C:blue}出牌次数{}减少至 1，",
+                    "每减少一次，获得 {X:mult,C:white}X#4#{} 倍率",
+                    "当前倍率：{X:mult,C:white}X#5#{}",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_double_lift={
-                name = "Double Lift",
+                name = "双重抽取",
                 text = {
-                    "Choose {C:attention}#4#{} more card",
-                    "in current pack",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "在当前卡包中多选择 {C:attention}#4#{} 张牌",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_recycle={
-                name = "Recycle",
+                name = "回收",
                 text = {
-                    "Reduce reroll price by {C:money}$#4#{}",
-                    "Cooldown: {C:mult}$#1#/$#2# #3#{}",
+                    "减少重投价格 {C:money}$#4#{}",
+                    "冷却时间：{C:mult}$#1#/$#2# #3#{}"
                 }
             },
             c_betm_abilities_glyph={
-                name = "Glyph",
+                name = "符文",
                 text = {
-                    "{C:attention}-#4#{} Ante, {C:money}-$#5#",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "{C:attention}-#4#{} Ante，{C:money}-$#5#",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_colour={
-                name = "Colour",
+                name = "色彩",
                 text = {
-                    "Create a random ability",
-                    "{C:inactive}(Must have room)",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "创建一个随机能力牌",
+                    "{C:inactive}(必须有空位)",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_extract={
-                name = "Extract",
+                name = "提取",
                 text = {
-                    "Create a {C:dark_edition}Negative {C:planet}Planet{}",
-                    "card of current hand",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "创建一张当前牌型的",
+                    "{C:dark_edition}负片{} {C:planet}星球{}牌",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_endoplasm={
-                name = "Endoplasm",
+                name = "内质",
                 text = {
-                    "Set a random {C:attention}consumable{}",
-                    "to be {C:dark_edition}Negative{}",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "使一张随机{C:attention}消耗牌{}",
+                    "变为{C:dark_edition}负片{}版本",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_pay2win={
-                name = "Pay2Win",
+                name = "氪金通关",
                 text = {
-                    "Pay {C:money}$#1#{} to let blind size {X:mult,C:white}X#2#{C:attention}",
-                    "and increase price by {C:money}$#3#{}",
-                    "price resets when round ends",
-                    "Cooldown: None",
+                    "支付 {C:money}$#1#{} 使盲注规模变为 {X:mult,C:white}X#2#{C:attention}",
+                    "并增加价格 {C:money}$#3#{}",
+                    "价格在本轮结束时重置",
+                    "冷却时间：无"
                 }
             },
             c_betm_abilities_number={
-                name = "Number",
+                name = "数字",
                 text = {
-                    "Select a {C:attention}Numbered{} card to be",
-                    "destroyed and draw {C:attention}X{} cards",
-                    "where {C:attention}X{} equals to its rank",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "选择一张{C:attention}数字牌{}将其摧毁，",
+                    "并抽取 {C:attention}X{} 张牌，",
+                    "{C:attention}X{} 等于该牌的点数",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_fog={
-                name = "Fog",
+                name = "迷雾",
                 text = {
-                    "During current round, {X:mult,C:white}X#4#{} Mult",
-                    "but cards are drawn {C:attention}face down",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "在本轮内，获得 {X:mult,C:white}X#4#{} 倍率，",
+                    "但抽取的牌将{C:attention}背面向朝上{}",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_antinomy={
-                name = "Antinomy",
+                name = "二律背反",
                 text = {
-                    "Create a temporary {C:dark_edition}Negative {C:attention}eternal{}",
-                    "copy of selected joker for this round",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "创建一张所选小丑的临时",
+                    "{C:dark_edition}负片{} {C:attention}永恒{} 复制品，持续至本轮结束",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_enhancer={
-                name = "Enhancer",
+                name = "强化器",
                 text = {
-                    "Enhance selected joker randomly",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "随机强化所选的小丑",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_zircon={
-                name = "Zircon",
+                name = "锆石",
                 text = {
-                    "{C:green}#4#%{} chance to create a",
-                    "{C:legendary,E:1}Legendary{} Joker, otherwise",
-                    "create a {C:legendary,E:1}Legendary{} Voucher",
-                    "Cooldown: {C:mult}#1#/#2# #3#{}",
+                    "{C:green}#4#%{} 几率创建一张 {C:legendary,E:1}传奇{} 小丑，",
+                    "否则创建一张 {C:legendary,E:1}传奇{} 券",
+                    "冷却时间：{C:mult}#1#/#2# #3#{}"
                 }
             },
             c_betm_abilities_rental_slot={
-                name = "Rental Slot",
+                name = "租赁槽位",
                 text = {
-                    "{C:dark_edition}+#1#{} Joker Slot. Lose",
-                    "{C:money}$#2#{} after each round",
-                    "{C:blue}Passive{}",
+                    "{C:dark_edition}+#1#{} 小丑槽位。在每轮",
+                    "结束之后失去 {C:money}$#2#{}",
+                    "{C:blue}被动能力{}"
                 }
             },
             c_betm_abilities_philosophy={
-                name = "Philosophy",
+                name = "哲学",
                 text = {
-                    "{C:attention}+#1#{} Ability Slot",
-                    "{C:blue}Passive{}",
+                    "{C:attention}+#1#{} 能力牌槽位",
+                    "{C:blue}被动能力{}"
                 }
             },
             c_betm_abilities_midas_touch={
-                name = "Midas Touch",
+                name = "迈达斯之触",
                 text = {
-                    "Gain {C:money}$#1#{} when",
-                    "using an ability",
-                    "{C:blue}Passive{}",
+                    "每当使用能力牌时，获得 {C:money}$#1#{}",
+                    "{C:blue}被动能力{}"
                 }
             },
             c_betm_abilities_thumb={
-                name = "Thumb",
+                name = "拇指",
                 text = {
-                    "If played hand has less than 5 cards,",
-                    "{C:attention}+#1#{} hands per card below {C:attention}5",
-                    "(Capped at {C:attention}+0.80{} per hand)",
-                    "{C:blue}Passive{}",
+                    "如果出牌数量小于 5 张，每少一张牌，",
+                    "每手牌获得 {C:attention}+#1#{} 次出牌次数",
+                    "(上限为每次出牌 {C:attention}+0.80{})",
+                    "{C:blue}被动能力{}"
                 }
             },
             c_betm_abilities_shield={
-                name = "Shield",
+                name = "盾牌",
                 text = {
-                    "{C:attention}Hand Size{} can't",
-                    "go below {C:attention}#1#",
-                    "{C:blue}Passive{}",
+                    "{C:attention}手牌上限{} 不会",
+                    "低于 {C:attention}#1#",
+                    "{C:blue}被动能力{}"
                 }
             },
             c_betm_abilities_shuffle={
-                name = "Shuffle",
+                name = "洗牌",
                 text = {
-                    "If no cards remain, shuffle",
-                    "all cards back into deck",
-                    "{C:blue}Passive{}",
+                    "如果没有余牌，将所有牌洗回牌组",
+                    "{C:blue}被动能力{}"
                 }
             },
             c_betm_abilities_dead_branch={
-                name = "Dead Branch",
+                name = "死枝",
                 text = {
-                    "When a card is {C:attention}destroyed{}, add",
-                    "a random card with {C:attention}enhancement{},",
-                    "{C:attention}seal{} and {C:attention}edition{} into deck",
-                    "{C:blue}Passive{}",
+                    "当一张牌被{C:attention}摧毁{}时，添加一张带有",
+                    "随机{C:attention}强化{}、{C:attention}蜡封{}和{C:attention}版本{}的随机牌到牌组中",
+                    "{C:blue}被动能力{}"
                 }
             },
             c_betm_abilities_decay={
-                name = "Decay",
+                name = "衰变",
                 text = {
-                    "{X:mult,C:white}X#2#{C:attention} blind size{} if played hand",
-                    "scores {C:attention}less then #1#% of blind{}",
-                    "{C:blue}Passive{}",
+                    "如果出的牌型得分{C:attention}低于盲注分数的 #1#%{}，",
+                    "使{C:attention}盲注规模{}变为 {X:mult,C:white}X#2#{}",
+                    "{C:blue}被动能力{}"
                 }
             },
             c_betm_abilities_echo={
-                name = "Echo",
+                name = "回响",
                 text = {
-                    "When {C:attention}first card{} of hand scores, put",
-                    "a temporary {C:dark_edition}Negative{} copy into hand",
-                    "{C:blue}Passive{}",
+                    "当一手牌中的{C:attention}第一张牌{}得分时，",
+                    "将其一张临时{C:dark_edition}负片{}复制品加入手牌",
+                    "{C:blue}被动能力{}"
                 }
             }
         },
         Voucher = {
             v_betm_abilities_able = {
-                name = "Able",
+                name = "能干",
                 text = { 
-                    "{C:attention}+#1#{} Ability Slot",
+                    "{C:attention}+#1#{} 能力牌槽位"
                 }
             },
             v_betm_abilities_capable = {
-                name = 'Capable',
+                name = "多才",
                 text = { 
-                    "{C:attention}+#1#{} Ability Slot",
+                    "{C:attention}+#1#{} 能力牌槽位"
                 }
             },
             v_betm_abilities_cooled_down = {
-                name = 'Cooled Down',
+                name = "冷静",
                 text = { 
-                    "Abilities cool down",
-                    "{C:green}#1#%{} faster"
+                    "能力牌冷却速度",
+                    "加快 {C:green}#1#%{}"
                 }
             },
             v_betm_abilities_cooled_below = {
-                name = 'Cooled Below',
+                name = "冷彻",
                 text = { 
-                    "Abilities can cool down",
-                    "into {C:attention}negative values",
-                    "{C:inactive}(e.g. -2/1 round)"
+                    "能力牌可以冷却至 {C:attention}负值{}",
+                    "{C:inactive}(例如：-2/1 轮)"
                 }
             },
         }
@@ -267,6 +260,9 @@ return {
         dictionary={
             b_ability_cards = "能力牌",
             k_ability = "能力",
-        },
+            k_decay = "衰变！",
+            k_echo = "回响！",
+            b_move_consumeable = "移动",
+        }
     }
 }
